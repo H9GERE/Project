@@ -39,8 +39,8 @@ Projektazonosító: **2026-OG-02**
 
 1. **Input:** A játékos cselekvést ír be vagy opciót választ a felületen.
 2. **Kontextus:** A rendszer összefésüli a fix világmodellt és az inputot.
-3. **Validáció:** A backend ellenőrzi a szabályokat, frissíti az adatbázist és a UI-t.
-4. **Generálás:** Az LLM szöveges folytatást és strukturált (JSON) állapotváltozást ad vissza.
+3. **Generálás:** Az LLM szöveges folytatást és strukturált (JSON) állapotváltozást ad vissza.
+4. **Validáció:** A backend ellenőrzi a szabályokat, frissíti az adatbázist és a UI-t.
 
 <!-- @col-break -->
 
