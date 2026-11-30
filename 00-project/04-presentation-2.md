@@ -24,7 +24,7 @@ Projektazonosító: **2026-OG-02**
 
 - **Hibrid architektúra:** A szabad LLM narratíva és a determinisztikus világmodell ötvözése a hallucinációk kiszűrésére.
 - **Szigorú állapotkezelés:** A játékállást csak validált JSON válaszok alapján, a determinisztikus háttérlogika módosíthatja.
-- **Perzisztencia:** Lokális játékmentés és visszatöltés, elkülönített API kulcskezeléssel.
+- **Perzisztencia:** A játékvilág állapota és a történet előzménye pontosan a mentett pontról folytatódik.
 
 ---
 
@@ -46,7 +46,7 @@ Projektazonosító: **2026-OG-02**
 
 ## Kiemelt követelmények
 
-- **Funkcionális:** Determinisztikus adatbázis, strukturált JSON kinyerés, mentés/betöltés, automatizált tesztek.
+- **Funkcionális:** Determinisztikus adatbázis, strukturált JSON kinyerés és mentés/betöltés.
 - **Kutatási:** Legalább két memóriakezelési stratégia (pl. összegzés vs. RAG) összehasonlítás.
 - **UI:**  Egy reszponzív felület, melyen keresztül szöveges visszajelzést kap és inputot adhat meg a felhasználó.
 
@@ -69,10 +69,10 @@ flowchart LR
 
 | Réteg | Jelölt technológiák | Fő szempont |
 | --- | --- | --- |
-| **Frontend** | React / Svelte vagy könnyű asztali UI | Reszponzív szöveges megjelenítés |
-| **Backend** | TypeScript (Node.js) vagy Python | Gyors JSON-feldolgozás, erős tesztelési és AI SDK ökoszisztéma |
-| **Adatbázis** | ChromaDB vagy MongoDB | Strukturált világállapotok és játékmentések megbízható tárolása |
-| **AI Integráció** | OpenAI / Anthropic API / LangChain | Structured Outputs (JSON mode) kényszerítése |
+| **Frontend** | React (TypeScript) | Komponens alapú UI felépítés |
+| **Backend** | Python | Gyors JSON-feldolgozás és validáció, natív ChromaDB integráció |
+| **Adatbázis** | ChromaDB | Vektoros RAG memória alapú adattárolás |
+| **AI Integráció** | OpenAI / Anthropic | Structured Outputs (JSON mode) kényszerítése / tokenmérés |
 
 ---
 
@@ -97,6 +97,6 @@ flowchart LR
 
 - **JSON séma megsértése:** Structured Outputs használata; tartalékként kötöttebb választási opciók.
 - **Túl komplex interakciók:** Rugalmas, hibrid adatbázis-séma tervezése.
-- **Mentések biztonsága:** Helyi JSON export/import használata file mentéshez.
-
+- **Mentések biztonsága:** Helyi JSON export/import használata file mentéshez. <br><br>
+  
 - **Dokumentáció:** Folyamatos dokumentáció, egyértelmű leírások.
