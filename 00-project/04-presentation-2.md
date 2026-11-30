@@ -89,12 +89,14 @@ flowchart LR
 
 ---
 
-<!-- @slide Nyitott kockázatok és tartalékok -->
+<!-- @slide Nyitott kockázatok és következő lépések -->
 
-# Nyitott kockázatok és tartalékok
+# Nyitott kockázatok és következő lépések
 
 <!-- @set-align left -->
 
 - **JSON séma megsértése:** Structured Outputs használata; tartalékként kötöttebb választási opciók.
 - **Túl komplex interakciók:** Rugalmas, hibrid adatbázis-séma tervezése.
 - **Mentések biztonsága:** Helyi JSON export/import használata file mentéshez.
+
+- **Dokumentáció:** Folyamatos dokumentáció, egyértelmű leírások.
