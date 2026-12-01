@@ -70,9 +70,9 @@ flowchart LR
 | Réteg | Jelölt technológiák | Fő szempont |
 | --- | --- | --- |
 | **Frontend** | React (TypeScript) | Komponens alapú UI felépítés |
-| **Backend** | Python | Gyors JSON-feldolgozás és validáció, natív ChromaDB integráció |
+| **Backend** | Python (FastAPI + Pydantic) | Gyors JSON-feldolgozás és validáció, natív ChromaDB integráció |
 | **Adatbázis** | ChromaDB | Vektoros RAG memória alapú adattárolás |
-| **AI Integráció** | OpenAI / Anthropic | Structured Outputs (JSON mode) kényszerítése / tokenmérés |
+| **AI Integráció** | Gemini API | Structured Outputs (JSON mode) kényszerítése / tokenmérés |
 
 ---
 
