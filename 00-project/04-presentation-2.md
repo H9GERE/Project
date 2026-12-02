@@ -47,7 +47,6 @@ Projektazonosító: **2026-OG-02**
 ## Kiemelt követelmények
 
 - **Funkcionális:** Determinisztikus adatbázis, strukturált JSON kinyerés és mentés/betöltés.
-- **Kutatási:** Legalább két memóriakezelési stratégia (pl. összegzés vs. RAG) összehasonlítás.
 - **UI:**  Egy reszponzív felület, melyen keresztül szöveges visszajelzést kap és inputot adhat meg a felhasználó.
 
 ---
@@ -84,8 +83,7 @@ flowchart LR
 
 1. **Alaparchitektúra és determinisztikus mag:** Adatbázis-séma kialakítása, állapotkezelő logika és automatizált egységtesztek megírása az AI integráció előtt.
 2. **LLM integráció és sémavalidáció:** API kapcsolat kiépítése, strukturált JSON kimenetek kényszerítése és hibakezelő (fallback) réteg fejlesztése.
-3. **Memóriakezelési benchmark:** Kontextus-összegzés és vektoriális keresés (RAG) tesztelése tokenköltség és konzisztencia szempontjából.
-4. **Felhasználói felület és perzisztencia:** A játékoldal, az állapotjelzők, valamint a mentés/betöltés funkciók véglegesítése.
+3. **Felhasználói felület és perzisztencia:** A játékoldal, az állapotjelzők, valamint a mentés/betöltés funkciók véglegesítése.
 
 ---
 
